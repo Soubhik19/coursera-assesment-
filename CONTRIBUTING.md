@@ -1,1 +1,1 @@
-CONTRIBUTING GUIDELINES CONTENT
+Guidelines for contributing to this project.
